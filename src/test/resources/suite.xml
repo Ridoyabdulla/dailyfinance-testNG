@@ -1,0 +1,12 @@
+<suite name="Daily Finance">
+    <test name="Admin user login">
+        <classes>
+            <class name="LoginTestRunner"/>
+        </classes>
+    </test>
+    <test name="User Registration">
+        <classes>
+            <class name="SignupTestRunner"/>
+        </classes>
+    </test>
+</suite>
